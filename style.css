@@ -2267,6 +2267,16 @@ a.work-card {
     color: var(--color-gray-600);
 }
 
+.footer-privacy {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.footer-privacy:hover {
+    color: var(--color-white);
+}
+
 /* Footer Social Links */
 .footer-social {
     display: flex;

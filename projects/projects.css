@@ -1176,6 +1176,16 @@ ul { list-style: none; }
     color: var(--color-gray-600);
 }
 
+.footer-privacy {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.footer-privacy:hover {
+    color: var(--color-white);
+}
+
 .footer-location {
     font-size: 0.75rem;
     color: var(--color-gray-500);
